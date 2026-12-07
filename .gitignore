@@ -1,0 +1,5 @@
+node_modules
+dist
+
+.sudo_as_admin_successful
+.npm/
